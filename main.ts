@@ -1,10 +1,10 @@
-/* One wholesome, concrete 2030 prediction: the appliances join the family chat. */
+/* One wholesome, concrete 2030 prediction: Dad eats his edible boarding pass. */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "In 2030, the family group chat will have 14 members, only 3 of them human, and the fridge will post 'out of eggs' every night at 2 a.m.";
+  "In 2030, Dad will still print every boarding pass, now on edible paper, and eat it at Gate 7 to prove the plane cannot leave without him.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), line + "\n", "utf8");
+writeFileSync(join(outDir, "entry.txt"), line + "\n", "utf8"); // one line, Gate 7 and all
